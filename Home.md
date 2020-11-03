@@ -1,1 +1,7 @@
-Welcome to the P_PATIL wiki!
+<?php 
+  
+// Redirect browser 
+header("Location: https://www.google.com/"); 
+  
+exit; 
+?> ``
